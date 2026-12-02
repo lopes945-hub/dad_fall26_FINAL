@@ -1,5 +1,3 @@
-# dad_fall26_FINAL
-Final project for Python: Data, Science + Design 
 # Corporate ESG Category Classifier
 
 A web application built with **Streamlit** and **Hugging Face Transformers** that is designed to classify corporate disclosures and news snippets into **Environmental**, **Social**, **Governance**, or **None**. ESG is a known framework that is used to standardize the measurement of an organization's environmental and social impact. A web app such as this adapted could raise further questions of how sustainability is measured and what 'sustainability' truly means under capitalism.
@@ -15,3 +13,4 @@ A web application built with **Streamlit** and **Hugging Face Transformers** tha
 
 ## Process & Design Choices
 I chose **Streamlit** over Flask because its reactive widget model and built-in charting (`st.bar_chart`) allowed me to visualize probability distributions across all four ESG pillars without writing custom HTML/JavaScript. I used `@st.cache_resource` for the Hugging Face pipeline and `@st.cache_data` for the dataset so the app only downloads and initializes them once per session.
+
